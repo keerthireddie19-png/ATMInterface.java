@@ -9,6 +9,7 @@ This project is a simple ATM Interface program developed using Java. It simulate
 * Check Balance
 * Deposit Money
 * Withdraw Money
+* Exit
 
 ## Technologies Used
 
